@@ -1,0 +1,3 @@
+# Apply nbstripout to Jupyter notebooks so outputs and ephemeral metadata are removed on commit
+*.ipynb filter=nbstripout
+*.ipynb diff=ipynb
